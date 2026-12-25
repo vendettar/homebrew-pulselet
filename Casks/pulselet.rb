@@ -1,6 +1,6 @@
 cask "pulselet" do
-  version "0.1.3"
-  sha256 "4bf83e1045e717797aa72cf5fba4b1210b233f5b26abe1e27eeec343ec402d4d"
+  version "0.1.4"
+  sha256 "2c4bba05d958a29f54f12585580e1f8218bc1de626be26bf0454c00393b49a16"
 
   url "https://github.com/vendettar/pulselet/releases/download/v#{version}/Pulselet-arm64.zip"
   name "Pulselet"
